@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>James Joseph & Co — Bespoke Fitted Furniture (West London)</title>
+  <meta name="description" content="James Joseph & Co — design, manufacture and install bespoke fitted furniture for architects, interior designers and contractors. Based in West London, working across Greater London & the South East." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='50' y='56' font-size='42' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>JJ</text></svg>">
+
+  <!-- Structured data for LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "James Joseph & Co",
+    "alternateName": "Previously Fullerton Joinery Co",
+    "description": "Design, manufacture and installation of bespoke fitted furniture for architects, interior designers and contractors. Based in West London, serving Greater London and the South East.",
+    "email": "james@jamesjosephandco.co.uk",
+    "telephone": "[INSERT PHONE NUMBER]",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "West London",
+      "addressRegion": "London",
+      "addressCountry": "UK"
+    },
+    "url": "",
+    "image": ""
+  }
+  </script>
+
+  <style>
+    /* Reset-ish */
+    :root{
+      --bg: #fff;
+      --fg: #000;
+      --muted: #666;
+      --accent: #000;
+      --max-width: 1100px;
+      --gap: clamp(1rem, 2.5vw, 2rem);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      color:var(--fg);
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      font-size:16px;
+    }
+
+    a{color:inherit;text-decoration:none}
+    header{
+      position:sticky; top:0; z-index:40;
+      background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.6));
+      backdrop-filter: blur(4px);
+      border-bottom:1px solid #eee;
+    }
+    .nav-wrap{
+      max-width:var(--max-width); margin:0 auto; display:flex; align-items:center; gap:1rem; padding:.8rem calc(1rem + 1vw);
+    }
+    .brand{display:flex; align-items:center; gap:.8rem; font-weight:700; letter-spacing:.02em}
+    .brand .logo{
+      width:42px; height:42px; display:inline-grid; place-items:center; background:#000; color:#fff; font-weight:700; font-size:14px;
+      border-radius:4px;
+    }
+    nav{margin-left:auto; display:flex; gap:1rem; align-items:center}
+    .nav-btn{padding:.45rem .8rem; border-radius:4px; font-weight:600}
+    .nav-btn:hover{opacity:.8}
+    .cta{
+      background:var(--accent); color:#fff; padding:.5rem .9rem; border-radius:4px; font-weight:700;
+    }
+
+    main{max-width:var(--max-width); margin:0 auto; padding:calc(var(--gap) * 1.2) calc(1rem + 1vw);}
+
+    /* Hero */
+    .hero{
+      display:grid; grid-template-columns: 1fr; gap:var(--gap); align-items:center; padding: calc(var(--gap) * 1.2) 0;
+    }
+    @media(min-width:900px){
+      .hero{grid-template-columns: 1fr 420px; gap:2.5rem;}
+    }
+    .hero-headline{
+      font-size:clamp(1.6rem, 3.8vw, 2.4rem); font-weight:800; margin:0 0 .5rem 0; letter-spacing: -0.01em;
+    }
+    .hero-sub{color:var(--muted); margin:0 0 1.2rem 0; max-width:60ch}
+    .hero-ctas{display:flex; gap:.8rem; align-items:center; flex-wrap:wrap}
+    .mini-card{
+      border:1px solid #eee; padding:1rem; border-radius:8px; display:flex; flex-direction:column; gap:.5rem; align-items:flex-start;
+      background: #fff;
+    }
+    .cap{font-size:.86rem; color:var(--muted); font-weight:600}
+    .lead{font-weight:700; font-size:1rem}
+
+    /* Sections */
+    section{padding: calc(var(--gap) * .8) 0; border-top:1px solid transparent}
+    h2{font-size:1.15rem; margin:0 0 .6rem 0; letter-spacing: .01em}
+    p{margin:0 0 .85rem 0; color:var(--muted)}
+    ul{margin:0 0 1rem 0; padding-left:1.2rem; color:var(--muted)}
+    .grid-3{display:grid; grid-template-columns:1fr; gap:1rem}
+    @media(min-width:760px){ .grid-3{grid-template-columns:repeat(3,1fr)} }
+
+    /* Gallery placeholders */
+    .gallery{display:grid; gap:12px; grid-template-columns:repeat(2,1fr)}
+    @media(min-width:900px){ .gallery{grid-template-columns:repeat(3,1fr)} }
+    .img-card{
+      border-radius:8px; overflow:hidden; min-height:120px; background:#f6f6f6; display:flex; align-items:center; justify-content:center;
+      border:1px solid #eee; color:var(--muted); font-weight:700; text-align:center; padding:1rem;
+    }
+
+    /* Contact card */
+    .contact-card{display:grid; gap:.8rem; grid-template-columns:1fr; padding:1rem; border:1px solid #eee; border-radius:8px; max-width:780px}
+    .muted-note{font-size:.95rem; color:var(--muted)}
+    .footer{border-top:1px solid #eee; padding:1.2rem 0; margin-top:2rem; color:var(--muted); text-align:center; font-size:.95rem}
+
+    /* Form */
+    form{display:grid; gap:.6rem}
+    input, textarea{padding:.6rem .7rem; border:1px solid #ddd; border-radius:6px; width:100%; font-size:1rem}
+    button[type="submit"]{background:#000; color:#fff; padding:.6rem .9rem; border:0; border-radius:6px; font-weight:700; cursor:pointer}
+
+    /* Small utilities */
+    .text-strong{color:#000; font-weight:700}
+    .tight{margin-top:-.2rem; margin-bottom:.2rem}
+    .small{font-size:.9rem; color:var(--muted)}
+    .spacer{height:1rem}
+    footer small{color:var(--muted)}
+
+    /* Mobile menu placeholder (no heavy JS) */
+    .mobile-toggle{display:none}
+    @media(max-width:680px){
+      nav{display:none}
+      .mobile-toggle{display:inline-block; margin-left:auto}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="brand" aria-label="James Joseph & Co">
+        <div class="logo" aria-hidden="true">JJ</div>
+        <div>
+          <div style="font-weight:700;">James Joseph & Co</div>
+          <div style="font-size:.78rem;color:#666;margin-top:2px;">Bespoke fitted furniture • West London</div>
+        </div>
+      </div>
+
+      <button class="mobile-toggle" aria-expanded="false" aria-controls="site-nav" onclick="document.getElementById('site-nav').classList.toggle('open')">Menu</button>
+
+      <nav id="site-nav" role="navigation" aria-label="Main navigation">
+        <a class="nav-btn" href="#about">About</a>
+        <a class="nav-btn" href="#capabilities">Capabilities</a>
+        <a class="nav-btn" href="#gallery">Gallery</a>
+        <a class="nav-btn" href="#contact">Contact</a>
+        <a class="cta" href="#contact">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div>
+        <h1 class="hero-headline">Bespoke fitted furniture — designed and made from scratch</h1>
+        <p class="hero-sub">We design, manufacture and install precision joinery for architects, interior designers and contractors. From technical drawings to final fit, everything is conceived and made in our West London workshop.</p>
+
+        <div class="hero-ctas">
+          <a class="cta" href="#contact">Start a Project</a>
+          <a class="nav-btn" href="#gallery">View Work</a>
+        </div>
+
+        <div style="margin-top:1.4rem; display:grid; gap:.8rem; grid-template-columns:repeat(auto-fit,minmax(180px,1fr));">
+          <div class="mini-card">
+            <div class="cap">Approach</div>
+            <div class="lead">From first principles to final fit — technical drawings, precision fabrication and controlled finishing.</div>
+          </div>
+          <div class="mini-card">
+            <div class="cap">Who we work with</div>
+            <div class="lead">Architects, interior designers and main contractors requiring reliable, design-led joinery.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column: Workshop / simple visual -->
+      <aside class="mini-card" aria-hidden="true">
+        <!-- Replace with a real photo: put <img src="path/to/photo.jpg" alt="..."> inside this aside -->
+        <svg width="100%" height="220" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" style="display:block">
+          <rect width="100%" height="100%" fill="#000"></rect>
+          <text x="50%" y="50%" fill="#fff" font-size="32" font-family="Arial" text-anchor="middle" alignment-baseline="middle">Your project photos here</text>
+        </svg>
+        <div style="font-size:.95rem;color:#666;margin-top:.7rem">Precision manufacturing & finish control — West London workshop</div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About James Joseph & Co</h2>
+      <p>At James Joseph & Co, we provide end-to-end design and manufacture of bespoke fitted furniture — each commission is individually designed and made to measure from scratch. We refuse to use pre-built modules; every piece is engineered to suit the space and the design intent.</p>
+
+      <p>Founded and led by James Fullerton, we partner with architects, interior designers and contractors who require precision, consistency and discretion on high-spec schemes. Our approach is pragmatic and technical — we translate drawings into buildable joinery with attention to tolerance, interface and finish.</p>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="capabilities" aria-labelledby="capabilities-heading">
+      <h2 id="capabilities-heading">Capabilities</h2>
+
+      <div class="grid-3">
+        <div>
+          <h3 style="margin:0 .0 .35rem 0">Design & Technical</h3>
+          <p class="small">Concept development, detailed shop drawings, material schedules and technical coordination with on-site teams.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 .0 .35rem 0">Precision Fabrication</h3>
+          <p class="small">CNC machining where required, traditional cabinetmaking joinery, prototype work and bespoke components.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 .0 .35rem 0">Finish & Installation</h3>
+          <p class="small">Spray finishing or natural finishes, workshop QA, and managed on-site installation with minimal disruption.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:1rem">
+        <ul>
+          <li>Bespoke wardrobes & dressing rooms</li>
+          <li>Media walls & architectural cabinetry</li>
+          <li>Kitchens, utility rooms & panelling</li>
+          <li>Trade joinery components & prototypes</li>
+          <li>Full site installation & final QA</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Project gallery — selected work</h2>
+      <p class="small">High-resolution images and short project notes make the strongest case. Replace these placeholders with your project photography (B&W or muted tones recommended).</p>
+
+      <div class="gallery" aria-hidden="false">
+        <!-- Replace these divs with <img src="path" alt="Project — short caption"> -->
+        <div class="img-card">Wardrobe — Richmond</div>
+        <div class="img-card">Media Wall — Chiswick</div>
+        <div class="img-card">Kitchen — Twickenham</div>
+        <div class="img-card">Feature Joinery — Notting Hill</div>
+        <div class="img-card">Dressing Room — West London</div>
+        <div class="img-card">Custom Components — Workshop</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+
+      <div class="contact-card">
+        <div>
+          <div style="font-weight:700;">James Joseph & Co</div>
+          <div class="small" style="margin-top:4px">Bespoke fitted furniture • West London — Greater London & the South East</div>
+        </div>
+
+        <div style="display:flex; gap:1rem; flex-wrap:wrap">
+          <div style="min-width:200px">
+            <div class="small tight">Email</div>
+            <div class="text-strong"><a href="mailto:james@jamesjosephandco.co.uk">james@jamesjosephandco.co.uk</a></div>
+          </div>
+          <div style="min-width:200px">
+            <div class="small tight">Phone</div>
+            <div class="text-strong"><a href="tel:[INSERT PHONE NUMBER]">[INSERT PHONE NUMBER]</a></div>
+          </div>
+          <div style="min-width:200px">
+            <div class="small tight">Location</div>
+            <div class="text-strong">West London (serving Greater London & the South East)</div>
+          </div>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div>
+          <p class="muted-note">Send drawings, schedules or a brief outline to our email and we’ll reply with availability and next steps. For trade enquiries only — architects, designers and contractors preferred.</p>
+        </div>
+
+        <!-- Simple "mailto" form — opens user's email client with prefilled subject & body -->
+        <form onsubmit="event.preventDefault(); mailToProject()">
+          <label class="small">Company / Name</label>
+          <input type="text" id="f-name" placeholder="e.g. Studio Name or Your Name" required>
+          <label class="small">Project location</label>
+          <input type="text" id="f-location" placeholder="e.g. West London / SW3" required>
+          <label class="small">Brief</label>
+          <textarea id="f-brief" rows="4" placeholder="Short project outline — sizes, scope, target date"></textarea>
+          <button type="submit">Email enquiry</button>
+        </form>
+
+        <script>
+          function encode(s){ return encodeURIComponent(s || '') }
+          function mailToProject(){
+            var name = document.getElementById('f-name').value.trim();
+            var location = document.getElementById('f-location').value.trim();
+            var brief = document.getElementById('f-brief').value.trim();
+            var subject = 'Project enquiry — ' + (name || 'New enquiry');
+            var body = 'Name/Company: ' + name + '%0D%0A' +
+                       'Location: ' + location + '%0D%0A%0D%0A' +
+                       'Brief:%0D%0A' + brief + '%0D%0A%0D%0A' +
+                       'Please add any attachments or links to photos here.';
+            window.location.href = 'mailto:james@jamesjosephandco.co.uk?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+          }
+        </script>
+
+        <div class="spacer"></div>
+
+        <div class="small">Prefer a PDF or Dropbox link? Attach it to your email. All enquiries are handled with discretion and typically receive a response within 48 hours.</div>
+      </div>
+    </section>
+
+    <div class="footer">
+      © <span id="year"></span> James Joseph & Co — Bespoke fitted furniture • Previously trading as Fullerton Joinery Co
+    </div>
+  </main>
+
+  <footer style="padding:1.2rem 0; text-align:center;">
+    <small>Designed for trade & design professionals — West London. To update details, edit this single HTML file: replace placeholders (phone, links, gallery images) and upload to your static host.</small>
+  </footer>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for same-page anchors
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click', function(e){
+        var target = document.querySelector(this.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
